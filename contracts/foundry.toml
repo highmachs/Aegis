@@ -1,0 +1,41 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.33"
+evm_version = "osaka"
+optimizer = true
+optimizer_runs = 1
+via_ir = true
+bytecode_hash = "none"
+cbor_metadata = false
+ffi = false
+fs_permissions = [{ access = "write", path = "../bench" }]
+
+[profile.default.fuzz]
+runs = 1000
+
+[profile.default.invariant]
+runs = 256
+depth = 64
+fail_on_revert = false
+shrink_run_limit = 5000
+
+[profile.fast]
+via_ir = false
+optimizer = true
+optimizer_runs = 1
+
+[profile.ci.invariant]
+runs = 1024
+depth = 128
+fail_on_revert = false
+
+[profile.deep.fuzz]
+runs = 100000
+
+[profile.deep.invariant]
+runs = 50000
+depth = 500
+fail_on_revert = false
+show_metrics = true

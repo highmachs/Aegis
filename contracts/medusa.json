@@ -1,0 +1,50 @@
+{
+  "fuzzing": {
+    "workers": 4,
+    "workerResetLimit": 50,
+    "timeout": 300,
+    "testLimit": 1000000,
+    "shrinkLimit": 100,
+    "callSequenceLength": 100,
+    "corpusDirectory": "./corpus/medusa",
+    "coverageEnabled": true,
+    "coverageFormats": ["lcov"],
+    "blockTimestampDelayMax": 604800,
+    "blockNumberDelayMax": 60480,
+    "targetContracts": ["AegisFuzzTarget"],
+    "senderAddresses": ["0x10000", "0x20000", "0x30000"],
+    "deployerAddress": "0x10000",
+    "chainConfig": {
+      "codeSizeCheckDisabled": true,
+      "cheatCodes": {
+        "cheatCodesEnabled": true,
+        "enableFFI": false
+      }
+    },
+    "testing": {
+      "stopOnFailedTest": true,
+      "stopOnFailedContractMatching": false,
+      "stopOnNoTests": true,
+      "testAllContracts": false,
+      "propertyTesting": {
+        "enabled": true,
+        "testPrefixes": ["invariant_", "property_"]
+      },
+      "assertionTesting": {
+        "enabled": true
+      }
+    }
+  },
+  "compilation": {
+    "platform": "crytic-compile",
+    "platformConfig": {
+      "target": ".",
+      "solcVersion": "",
+      "exportDirectory": "",
+      "args": ["--foundry-compile-all"]
+    }
+  },
+  "slither": {
+    "useSlither": false
+  }
+}

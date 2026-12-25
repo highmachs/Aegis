@@ -1,0 +1,20 @@
+[package]
+name = "policy-sim"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+policy-core = { path = "../policy-core" }
+policy-codec = { path = "../policy-codec" }
+policy-risk = { path = "../policy-risk" }
+policy-audit = { path = "../policy-audit" }
+alloy = { workspace = true }
+revm = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[lints]
+workspace = true

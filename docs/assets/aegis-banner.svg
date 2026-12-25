@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040812"/>
+      <stop offset="50%" stop-color="#071222"/>
+      <stop offset="100%" stop-color="#050b16"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="shieldClip">
+      <path d="M 190 78 L 258 104 L 258 166 C 258 208 228 238 190 252 C 152 238 122 208 122 166 L 122 104 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background & grid -->
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+
+  <!-- Ambient radial glow behind shield -->
+  <circle cx="190" cy="162" r="145" fill="url(#halo)">
+    <animate attributeName="r" values="130;155;130" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle flowing circuit traces on right -->
+  <g stroke="#22d3ee" stroke-opacity="0.2" stroke-width="1.2" fill="none">
+    <path d="M 320 90 H 540 L 570 60 H 1160"/>
+    <path d="M 320 245 H 640 L 670 275 H 1160"/>
+    <path d="M 960 60 V 140 L 990 170 H 1160"/>
+  </g>
+  <!-- Moving signal pulses along traces -->
+  <circle r="3" fill="#22d3ee" filter="url(#glow)">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 320 90 H 540 L 570 60 H 1160"/>
+  </circle>
+  <circle r="2.6" fill="#34d399" filter="url(#glow)">
+    <animateMotion dur="5.4s" begin="1.2s" repeatCount="indefinite" path="M 320 245 H 640 L 670 275 H 1160"/>
+  </circle>
+  <circle r="2.2" fill="#60a5fa" filter="url(#glow)">
+    <animateMotion dur="3.8s" begin="0.5s" repeatCount="indefinite" path="M 960 60 V 140 L 990 170 H 1160"/>
+  </circle>
+
+  <!-- Rotating orbital verification rings around shield -->
+  <g transform="translate(190 162)">
+    <circle r="102" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="14 10 4 10" stroke-opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="86" fill="none" stroke="#34d399" stroke-width="1.2" stroke-dasharray="40 20 8 20" stroke-opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Shield crest -->
+  <path d="M 190 78 L 258 104 L 258 166 C 258 208 228 238 190 252 C 152 238 122 208 122 166 L 122 104 Z"
+        fill="#07182b" stroke="url(#shieldGrad)" stroke-width="3" filter="url(#glow)"/>
+  <path d="M 190 94 L 243 114 L 243 163 C 243 197 219 221 190 233 C 161 221 137 197 137 163 L 137 114 Z"
+        fill="none" stroke="#22d3ee" stroke-width="1" stroke-opacity="0.45"/>
+
+  <!-- Merkle node graph inside shield -->
+  <g stroke="#34d399" stroke-width="1.5" stroke-opacity="0.75">
+    <line x1="190" y1="128" x2="165" y2="165"/>
+    <line x1="190" y1="128" x2="215" y2="165"/>
+    <line x1="165" y1="165" x2="152" y2="196"/>
+    <line x1="165" y1="165" x2="178" y2="196"/>
+    <line x1="215" y1="165" x2="202" y2="196"/>
+    <line x1="215" y1="165" x2="228" y2="196"/>
+  </g>
+  <g fill="#22d3ee" filter="url(#glow)">
+    <circle cx="190" cy="128" r="5.5">
+      <animate attributeName="r" values="5;7;5" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="165" cy="165" r="4"/>
+    <circle cx="215" cy="165" r="4"/>
+  </g>
+  <g fill="#34d399">
+    <circle cx="152" cy="196" r="3"/>
+    <circle cx="178" cy="196" r="3"/>
+    <circle cx="202" cy="196" r="3"/>
+    <circle cx="228" cy="196" r="3"/>
+  </g>
+
+  <!-- Sweeping laser verification beam inside shield -->
+  <g clip-path="url(#shieldClip)">
+    <rect x="120" y="60" width="140" height="24" fill="url(#scanBeam)">
+      <animate attributeName="y" values="60;250;60" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Floating subtle hash labels -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#38bdf8" fill-opacity="0.32">
+    <text x="975" y="100">0xd7e2...265f<animate attributeName="opacity" values="0.15;0.55;0.15" dur="4s" repeatCount="indefinite"/></text>
+    <text x="1000" y="124">merkle::root<animate attributeName="opacity" values="0.5;0.15;0.5" dur="4.5s" repeatCount="indefinite"/></text>
+    <text x="970" y="218">ERC-7562: 0 SSTORE<animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.8s" repeatCount="indefinite"/></text>
+    <text x="990" y="242">HF-2: 0 DELEGATECALL<animate attributeName="opacity" values="0.55;0.2;0.55" dur="4.8s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- Main Wordmark & Subtitle -->
+  <text x="348" y="156" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif"
+        font-size="76" font-weight="800" letter-spacing="10" fill="url(#accent)" filter="url(#glow)">AEGIS</text>
+
+  <text x="352" y="196" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif"
+        font-size="21" font-weight="500" fill="#e2e8f0" letter-spacing="0.4">
+    Smart-Account Security, Recovery &amp; Authorization Policy Engine
+  </text>
+
+  <!-- Tech Pill Bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+    <rect x="352" y="214" width="118" height="26" rx="13" fill="#0b2239" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="411" y="231" text-anchor="middle" fill="#67e8f9">ERC-4337 v0.9</text>
+
+    <rect x="480" y="214" width="90" height="26" rx="13" fill="#0b2239" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="525" y="231" text-anchor="middle" fill="#6ee7b7">EIP-7702</text>
+
+    <rect x="580" y="214" width="118" height="26" rx="13" fill="#0b2239" stroke="#60a5fa" stroke-opacity="0.6"/>
+    <text x="639" y="231" text-anchor="middle" fill="#93c5fd">Rust no_std</text>
+
+    <rect x="708" y="214" width="112" height="26" rx="13" fill="#0b2239" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="764" y="231" text-anchor="middle" fill="#67e8f9">C++23 Oracle</text>
+
+    <rect x="830" y="214" width="104" height="26" rx="13" fill="#0b2239" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="882" y="231" text-anchor="middle" fill="#6ee7b7">22,081 B</text>
+  </g>
+
+  <!-- Crisp border accent -->
+  <rect x="1" y="1" width="1198" height="318" rx="12" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.35"/>
+</svg>

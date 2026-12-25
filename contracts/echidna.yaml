@@ -1,0 +1,12 @@
+testMode: property
+workers: 4
+seqLen: 150
+testLimit: 500000
+shrinkLimit: 5000
+coverage: true
+corpusDir: corpus/echidna
+maxTimeDelay: 604800
+maxBlockDelay: 60480
+sender: ["0x10000", "0x20000", "0x30000"]
+deployer: "0x10000"
+cryticArgs: ["--foundry-compile-all"]

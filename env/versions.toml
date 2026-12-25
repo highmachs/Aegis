@@ -1,0 +1,8 @@
+[toolchains]
+rust = "1.99.1"
+foundry = "1.10.1"
+solc = "0.8.33"
+evm_version = "osaka"
+openzeppelin_contracts = "5.7.0"
+account_abstraction = "0.9.0"
+cpp_standard = "23"

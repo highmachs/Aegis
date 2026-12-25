@@ -1,0 +1,35 @@
+[package]
+name = "testkit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+policy-core = { path = "../policy-core" }
+policy-codec = { path = "../policy-codec" }
+alloy = { workspace = true }
+revm = { workspace = true }
+proptest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+policy-audit = { path = "../policy-audit" }
+policy-sim = { path = "../policy-sim" }
+policy-risk = { path = "../policy-risk" }
+policy-chain = { path = "../policy-chain" }
+aegisd = { path = "../aegisd" }
+campaign = { path = "../campaign" }
+criterion = { workspace = true }
+sqlx = { workspace = true }
+reqwest = { version = "0.13", features = ["json"] }
+tokio = { workspace = true }
+tempfile = "3"
+
+[[bench]]
+name = "eval_bench"
+harness = false
+
+[lints]
+workspace = true

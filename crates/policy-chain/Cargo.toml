@@ -1,0 +1,19 @@
+[package]
+name = "policy-chain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+policy-core = { path = "../policy-core" }
+policy-codec = { path = "../policy-codec" }
+policy-audit = { path = "../policy-audit" }
+alloy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+
+[lints]
+workspace = true

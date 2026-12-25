@@ -1,0 +1,19 @@
+[package]
+name = "policy-codec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+policy-core = { path = "../policy-core" }
+alloy-primitives = { workspace = true, features = ["serde"] }
+alloy-sol-types = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_json_canonicalizer = { workspace = true }
+toml = { workspace = true }
+thiserror = { workspace = true }
+hex = { workspace = true }
+
+[lints]
+workspace = true

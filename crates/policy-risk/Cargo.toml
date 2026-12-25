@@ -1,0 +1,13 @@
+[package]
+name = "policy-risk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+policy-core = { path = "../policy-core" }
+alloy-primitives = { workspace = true, features = ["serde"] }
+serde = { workspace = true }
+
+[lints]
+workspace = true

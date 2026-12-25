@@ -1,0 +1,38 @@
+[chain]
+rpc_url = 'http://127.0.0.1:8545'
+chain_id = 31337
+entry_point = '0x433709009B8330FDa32311DF1C2AFA402eD8D009'
+bundler_url = 'http://127.0.0.1:3000'
+
+[account]
+mode = 'A'
+preset = 'standard'
+admin_delay = '72h'
+recovery_delay = '72h'
+recovery_expiry = '7d'
+lock_duration = '48h'
+lock_cooldown = '7d'
+guardian_threshold = 2
+
+[policy]
+allow_wildcard_target = false
+allow_wildcard_selector = false
+allow_sensitive = false
+max_session_lifetime = '30d'
+default_validation_mode = 'full_static'
+
+[simulation]
+enabled = true
+temporal_checks = ['+1block', '+30m']
+refuse_on_deny = true
+risk_threshold = 70
+
+[audit]
+backend = 'sqlite'
+url = 'sqlite://aegis.db'
+store_calldata = false
+checkpoint_every = 1000
+
+[resources]
+max_workers = 'cores-2'
+max_rss_mb = 24000

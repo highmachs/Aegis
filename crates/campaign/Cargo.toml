@@ -1,0 +1,25 @@
+[package]
+name = "campaign"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+policy-audit = { path = "../policy-audit" }
+async-trait = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+tokio = { workspace = true }
+sqlx = { workspace = true }
+sysinfo = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { workspace = true }
+
+[lints]
+workspace = true

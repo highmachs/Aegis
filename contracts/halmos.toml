@@ -1,0 +1,5 @@
+[global]
+solver = "cvc5-int"
+solver_timeout_assertion = 30000
+loop = 4
+ffi = false

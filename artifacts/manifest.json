@@ -1,0 +1,56 @@
+{
+  "solc": "0.8.33",
+  "evm_version": "osaka",
+  "bytecode_hash": "none",
+  "cbor_metadata": false,
+  "contracts": {
+    "AegisAccount": {
+      "runtime_bytes": 22081,
+      "runtime_keccak256": "0xd7e214bbce10e47c7c25f2d167f66c46306619f3afccbe9919429f095ad0265f",
+      "initcode_bytes": 22622,
+      "initcode_keccak256": "0xde960ef85f0c747d562ff75b750816b4eb9c433bf52285b2f03447eab1c47a61"
+    },
+    "AegisDelegate7702": {
+      "runtime_bytes": 22081,
+      "runtime_keccak256": "0xd7e214bbce10e47c7c25f2d167f66c46306619f3afccbe9919429f095ad0265f",
+      "initcode_bytes": 22622,
+      "initcode_keccak256": "0xde960ef85f0c747d562ff75b750816b4eb9c433bf52285b2f03447eab1c47a61"
+    },
+    "AegisFactory": {
+      "runtime_bytes": 1756,
+      "runtime_keccak256": "0x51ad7c2d7780dbd17cafa5490bcf2f8e8f33fd9ee6c0871bbe0d2a507148a270",
+      "initcode_bytes": 1989,
+      "initcode_keccak256": "0x221920facc13c3e58fca0bd2c00ffe0b28427c31b2a995b454200b3ab6f71de5"
+    },
+    "AegisGovernance": {
+      "runtime_bytes": 19387,
+      "runtime_keccak256": "0x464fbb79ff1beab766534f48b0b98b1c51810fb45981d1c13f102ece0a2e7f7d",
+      "initcode_bytes": 19413,
+      "initcode_keccak256": "0x598f969fad4778ba891f72ba27a65f6aca546975d03bd46d24fc018632ca82c4"
+    },
+    "AegisHelper": {
+      "runtime_bytes": 9655,
+      "runtime_keccak256": "0xa95d81ac966f12b1881abd794a1b33ce6494e793da108bcb05080a75ba81061a",
+      "initcode_bytes": 9681,
+      "initcode_keccak256": "0x330f4d116b517b181bf43f16e8979af358e4da8c072217a31dd40c7df955e0ff"
+    },
+    "P256Verifier": {
+      "runtime_bytes": 3092,
+      "runtime_keccak256": "0x84467f1d091b5967473979706dadb8587f3980ee097fb91c7145ad2a5787b14f",
+      "initcode_bytes": 3118,
+      "initcode_keccak256": "0xfe4789dc85499ae450a103391cd19b04e58214848d4d577c16ca9b318ca48a51"
+    },
+    "WebAuthnVerifier": {
+      "runtime_bytes": 5001,
+      "runtime_keccak256": "0x271e4b0e4a7f75390a404318b3752fce6324e5c5a0e31990961976920a3819d1",
+      "initcode_bytes": 5027,
+      "initcode_keccak256": "0x856a1b2423f119d40602b656b55af8220ce1ecf548d6119d7ab8696e9654996c"
+    },
+    "WeightedMultiSigner": {
+      "runtime_bytes": 2415,
+      "runtime_keccak256": "0x3d86d9d0d2dcb9c2176acb60119cf6388d2d99378a164535eaa0200faa41d987",
+      "initcode_bytes": 2441,
+      "initcode_keccak256": "0x554889831500785629efff3403e70f617595276dfbd103db88a748994edafcf2"
+    }
+  }
+}

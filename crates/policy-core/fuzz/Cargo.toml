@@ -1,0 +1,31 @@
+[package]
+name = "policy-core-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+
+[dependencies]
+libfuzzer-sys = "0.4"
+alloy-primitives = { version = "1", default-features = false }
+policy-core = { path = ".." }
+policy-codec = { path = "../../policy-codec" }
+
+[[bin]]
+name = "fuzz_evaluate"
+path = "fuzz_targets/fuzz_evaluate.rs"
+doc = false
+
+[[bin]]
+name = "fuzz_codec_decode"
+path = "fuzz_targets/fuzz_codec_decode.rs"
+doc = false
+
+[[bin]]
+name = "fuzz_dsl_parse"
+path = "fuzz_targets/fuzz_dsl_parse.rs"
+doc = false

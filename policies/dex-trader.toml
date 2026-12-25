@@ -1,0 +1,37 @@
+[policy]
+name = 'dex-trader'
+version = 1
+
+[budget]
+window_seconds = 3600
+native_per_window = '200000000000000000'
+native_lifetime = '1000000000000000000'
+call_limit = 50
+valid_for = '24h'
+watched = ['0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48']
+
+[[budget.token]]
+address = '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48'
+per_window = '500000000'
+lifetime = '2000000000'
+
+[[rule]]
+target = '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48'
+selector = 'approve(address,uint256)'
+words = 2
+outflow = { kind = 'erc20_approve', amount_arg = 1 }
+args = [
+  { index = 0, op = 'addr_eq', value = '0x111111125421cA6dc452d289314280a0f8842A65' },
+  { index = 1, op = 'lte', value = '500000000' },
+]
+
+[[rule]]
+target = '0x111111125421cA6dc452d289314280a0f8842A65'
+selector = 'exactInputSingle(address,address,address,uint256,uint256)'
+words = 5
+args = [
+  { index = 0, op = 'addr_eq', value = '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48' },
+  { index = 2, op = 'addr_eq', value = '0x1000000000000000000000000000000000000001' },
+  { index = 3, op = 'lte', value = '500000000' },
+  { index = 4, op = 'gte', value = '1' },
+]

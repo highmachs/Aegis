@@ -1,0 +1,46 @@
+[campaign]
+name = 'nightly-standard'
+profile = 'standard'
+seed = 'auto'
+stop_on_first_finding = false
+
+[budget]
+wall_clock = '4h'
+max_workers = 'cores-2'
+max_rss_mb = 24000
+max_corpus_mb = 4000
+sequence_length = 200
+test_limit = 200000000
+
+[[engine]]
+name = 'forge-invariant'
+platform = 'win-native'
+profile = 'ci'
+
+[[engine]]
+name = 'proptest'
+platform = 'win-native'
+profile = 'standard'
+
+[[engine]]
+name = 'differential'
+platform = 'win-native'
+profile = 'standard'
+
+[[engine]]
+name = 'halmos'
+platform = 'win-native'
+config = 'contracts/halmos.toml'
+
+[[engine]]
+name = 'medusa'
+platform = 'wsl2'
+config = 'contracts/medusa.json'
+
+[[engine]]
+name = 'echidna'
+platform = 'wsl2'
+config = 'contracts/echidna.yaml'
+
+[reporting]
+db = 'sqlite://aegis.db'

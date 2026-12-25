@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#081325"/>
+    </linearGradient>
+    <filter id="g2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#60a5fa"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="400" rx="12" fill="url(#bg2)" stroke="#1e3a5f" stroke-width="1.2"/>
+
+  <!-- Zone headers -->
+  <text x="155" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#64748b" letter-spacing="2">ENTRY LANES</text>
+  <text x="580" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#22d3ee" letter-spacing="2">ON-CHAIN TCB (SOLIDITY 0.8.33 · OSAKA)</text>
+  <text x="1025" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#34d399" letter-spacing="2">OFF-CHAIN VERIFICATION</text>
+
+  <!-- Subtle zone frames -->
+  <rect x="30" y="48" width="250" height="322" rx="10" fill="#071220" stroke="#1e3a5f" stroke-dasharray="6 4"/>
+  <rect x="320" y="48" width="520" height="322" rx="10" fill="#061426" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="880" y="48" width="290" height="322" rx="10" fill="#061a1b" stroke="#34d399" stroke-opacity="0.35"/>
+
+  <!-- Left: Entry Lanes -->
+  <g font-family="'Segoe UI', system-ui, sans-serif">
+    <rect x="52" y="76" width="206" height="68" rx="8" fill="#0c1f35" stroke="#22d3ee"/>
+    <text x="155" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Mode A: ERC-4337 v0.9</text>
+    <text x="155" y="126" text-anchor="middle" font-size="11.5" fill="#94a3b8" font-family="ui-monospace, monospace">AegisFactory · 45 B clone</text>
+
+    <rect x="52" y="170" width="206" height="68" rx="8" fill="#0c1f35" stroke="#60a5fa"/>
+    <text x="155" y="197" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Mode B: EIP-7702 EOA</text>
+    <text x="155" y="220" text-anchor="middle" font-size="11.5" fill="#94a3b8" font-family="ui-monospace, monospace">AegisDelegate7702 · ERC-7201</text>
+
+    <rect x="52" y="264" width="206" height="68" rx="8" fill="#0c1f35" stroke="#34d399"/>
+    <text x="155" y="291" text-anchor="middle" font-size="14" font-weight="700" fill="#e2e8f0">Guardians &amp; Passkeys</text>
+    <text x="155" y="314" text-anchor="middle" font-size="11.5" fill="#94a3b8" font-family="ui-monospace, monospace">P-256 · WebAuthn · t-of-n</text>
+  </g>
+
+  <!-- Center: On-Chain Modules -->
+  <g font-family="'Segoe UI', system-ui, sans-serif">
+    <rect x="350" y="96" width="210" height="106" rx="10" fill="#0d253f" stroke="#22d3ee" stroke-width="2" filter="url(#g2)"/>
+    <text x="455" y="126" text-anchor="middle" font-size="16" font-weight="800" fill="#67e8f9">AegisAccount</text>
+    <text x="455" y="148" text-anchor="middle" font-size="11.5" fill="#cbd5e1" font-family="ui-monospace, monospace">22,081 B · 0 DELEGATECALL</text>
+    <text x="455" y="169" text-anchor="middle" font-size="11" fill="#94a3b8" font-family="ui-monospace, monospace">validateUserOp · 0 SSTORE</text>
+    <text x="455" y="188" text-anchor="middle" font-size="11" fill="#34d399" font-family="ui-monospace, monospace">nonReentrantAegis (tstore)</text>
+
+    <rect x="612" y="76" width="204" height="68" rx="8" fill="#0c1f35" stroke="#f59e0b"/>
+    <text x="714" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#fde68a">AegisGovernance</text>
+    <text x="714" y="125" text-anchor="middle" font-size="11" fill="#94a3b8" font-family="ui-monospace, monospace">CALL · Timelock · Recovery</text>
+
+    <rect x="612" y="170" width="204" height="68" rx="8" fill="#0c1f35" stroke="#60a5fa"/>
+    <text x="714" y="197" text-anchor="middle" font-size="14" font-weight="700" fill="#bfdbfe">AegisHelper</text>
+    <text x="714" y="219" text-anchor="middle" font-size="11" fill="#94a3b8" font-family="ui-monospace, monospace">STATICCALL · ERC-7739</text>
+
+    <rect x="350" y="256" width="466" height="84" rx="8" fill="#091b2e" stroke="#34d399" stroke-opacity="0.7"/>
+    <text x="583" y="284" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6ee7b7">Core Libraries &amp; Hard-Floor Enforcement</text>
+    <text x="583" y="308" text-anchor="middle" font-size="11.5" fill="#cbd5e1" font-family="ui-monospace, monospace">PolicyLib (HF-1..HF-8) · MerkleLib (121 gas) · SpendLib · NonceLib</text>
+    <text x="583" y="327" text-anchor="middle" font-size="10.5" fill="#94a3b8" font-family="ui-monospace, monospace">ERC-7201 isolated slots · soft-fail strikes · balance post-conditions</text>
+  </g>
+
+  <!-- Right: Off-Chain Engine -->
+  <g font-family="'Segoe UI', system-ui, sans-serif">
+    <rect x="904" y="76" width="242" height="58" rx="8" fill="#0c2627" stroke="#34d399"/>
+    <text x="1025" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#a7f3d0">policy-core (Rust no_std)</text>
+    <text x="1025" y="121" text-anchor="middle" font-size="11" fill="#94a3b8" font-family="ui-monospace, monospace">24.17 µs eval · 0 unsafe</text>
+
+    <rect x="904" y="154" width="242" height="58" rx="8" fill="#0c2627" stroke="#22d3ee"/>
+    <text x="1025" y="179" text-anchor="middle" font-size="13.5" font-weight="700" fill="#a5f3fc">aegis-oracle (C++23)</text>
+    <text x="1025" y="199" text-anchor="middle" font-size="11" fill="#94a3b8" font-family="ui-monospace, monospace">Keccak-256 · EIP-712 parity</text>
+
+    <rect x="904" y="232" width="242" height="58" rx="8" fill="#0c2627" stroke="#60a5fa"/>
+    <text x="1025" y="257" text-anchor="middle" font-size="13.5" font-weight="700" fill="#bfdbfe">aegisd + REVM Preflight</text>
+    <text x="1025" y="277" text-anchor="middle" font-size="11" fill="#94a3b8" font-family="ui-monospace, monospace">IPC · ERC-5792 · Risk Score</text>
+
+    <rect x="904" y="306" width="242" height="44" rx="8" fill="#0b1f29" stroke="#34d399" stroke-opacity="0.7"/>
+    <text x="1025" y="333" text-anchor="middle" font-size="12" font-weight="700" fill="#6ee7b7">Hash-Chained Verdict Log</text>
+  </g>
+
+  <!-- Animated flow connectors -->
+  <g fill="none" stroke-width="1.8">
+    <path id="p1" d="M 258 110 H 304 V 136 H 346" stroke="#22d3ee" marker-end="url(#arrC)"/>
+    <path id="p2" d="M 258 204 H 304 V 162 H 346" stroke="#60a5fa" marker-end="url(#arrB)"/>
+    <path id="p3" d="M 258 298 H 304 V 298 H 346" stroke="#34d399" marker-end="url(#arrG)"/>
+    <path id="p4" d="M 560 126 H 608" stroke="#f59e0b" marker-end="url(#arrC)"/>
+    <path id="p5" d="M 560 176 H 586 V 204 H 608" stroke="#60a5fa" marker-end="url(#arrB)"/>
+    <path id="p6" d="M 455 202 V 252" stroke="#34d399" marker-end="url(#arrG)"/>
+    <path id="p7" d="M 816 298 H 860 V 183 H 900" stroke="#22d3ee" marker-end="url(#arrC)"/>
+    <path id="p8" d="M 816 260 H 900" stroke="#60a5fa" marker-end="url(#arrB)"/>
+  </g>
+
+  <!-- Moving animated data packets -->
+  <circle r="3.5" fill="#22d3ee" filter="url(#g2)"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="3.5" fill="#60a5fa" filter="url(#g2)"><animateMotion dur="3.1s" begin="0.8s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="3.5" fill="#34d399" filter="url(#g2)"><animateMotion dur="2.9s" begin="1.4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  <circle r="3" fill="#fde68a" filter="url(#g2)"><animateMotion dur="2.0s" begin="0.3s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+  <circle r="3" fill="#67e8f9" filter="url(#g2)"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+  <circle r="3" fill="#93c5fd" filter="url(#g2)"><animateMotion dur="2.5s" begin="0.5s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion></circle>
+</svg>

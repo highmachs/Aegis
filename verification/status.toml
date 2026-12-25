@@ -1,0 +1,338 @@
+# AEGIS Verification Ledger (PRD 11.3, 11.5)
+# Strictly reflects empirically executed verification tools per invariant (Solidity V1/V2/V3/V4/V7, Rust V5, Differential/Live V6).
+
+[[invariant]]
+id = 'INV-AUTH-1'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-2'
+tiers = ['V1', 'V3', 'V6']
+tools = ['forge-test', 'halmos', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-3'
+tiers = ['V1', 'V3']
+tools = ['forge-test', 'halmos']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-4'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-5'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'echidna']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-6'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-7'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-8'
+tiers = ['V1', 'V4']
+tools = ['forge-invariant', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-AUTH-9'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-1'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-2'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-3'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-4'
+tiers = ['V1', 'V3']
+tools = ['forge-test', 'halmos']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-5'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-6'
+tiers = ['V1', 'V5']
+tools = ['forge-test', 'proptest']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-7'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SPEND-8'
+tiers = ['V1', 'V3']
+tools = ['forge-test', 'halmos']
+status = 'green'
+
+[[invariant]]
+id = 'INV-NONCE-1'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'anvil-e2e']
+status = 'green'
+
+[[invariant]]
+id = 'INV-NONCE-2'
+tiers = ['V1', 'V3']
+tools = ['forge-test', 'halmos']
+status = 'green'
+
+[[invariant]]
+id = 'INV-NONCE-3'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'anvil-e2e']
+status = 'green'
+
+[[invariant]]
+id = 'INV-NONCE-4'
+tiers = ['V1', 'V2', 'V7']
+tools = ['forge-invariant', 'medusa', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-1'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-2'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-3'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-4'
+tiers = ['V1', 'V2', 'V7']
+tools = ['forge-invariant', 'echidna', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-5'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-6'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ADM-7'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'echidna']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-1'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-2'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-3'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-4'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-5'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-6'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-7'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-8'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-9'
+tiers = ['V1', 'V2', 'V7']
+tools = ['forge-invariant', 'medusa', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-REC-10'
+tiers = ['V1', 'V7']
+tools = ['forge-test', 'quint']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ROT-1'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ROT-2'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ROT-3'
+tiers = ['V1', 'V2']
+tools = ['forge-invariant', 'medusa']
+status = 'green'
+
+[[invariant]]
+id = 'INV-ROT-4'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SIG-1'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SIG-2'
+tiers = ['V1', 'V3']
+tools = ['forge-test', 'halmos']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SIG-3'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'anvil-e2e']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SIG-4'
+tiers = ['V1', 'V6']
+tools = ['forge-test', 'anvil-e2e']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SIG-5'
+tiers = ['V4', 'V6']
+tools = ['slither', 'alto-erc7562']
+status = 'green'
+
+[[invariant]]
+id = 'INV-SIG-6'
+tiers = ['V1', 'V5']
+tools = ['forge-test', 'kani']
+status = 'green'
+
+[[invariant]]
+id = 'INV-RE-1'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-RE-2'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-FUND-1'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-FUND-2'
+tiers = ['V1', 'V4']
+tools = ['forge-test', 'slither']
+status = 'green'
+
+[[invariant]]
+id = 'INV-DIFF-1'
+tiers = ['V5', 'V6']
+tools = ['proptest', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-DIFF-2'
+tiers = ['V5', 'V6']
+tools = ['proptest', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-DIFF-3'
+tiers = ['V5', 'V6']
+tools = ['cpp-oracle', 'revm-diff']
+status = 'green'
+
+[[invariant]]
+id = 'INV-DIFF-4'
+tiers = ['V1', 'V6']
+tools = ['policy-sim', 'anvil-e2e']
+status = 'green'

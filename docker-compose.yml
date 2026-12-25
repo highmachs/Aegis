@@ -1,0 +1,20 @@
+services:
+  anvil:
+    build:
+      context: .
+      dockerfile: docker/aegis-chain.Dockerfile
+    ports:
+      - "8545:8545"
+    healthcheck:
+      test: ["CMD", "cast", "block-number", "--rpc-url", "http://127.0.0.1:8545"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  verify:
+    build:
+      context: .
+      dockerfile: docker/aegis-verify.Dockerfile
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
